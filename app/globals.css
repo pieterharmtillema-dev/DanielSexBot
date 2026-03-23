@@ -82,7 +82,7 @@ h1 {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 28px;
-  align-items: end;
+  align-items: flex-end;
 }
 
 .picker {
